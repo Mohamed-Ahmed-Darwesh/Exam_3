@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shahbnder\\source\\repos\\EF_Core_Exam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2DAEC-5B3E-4C0B-AC02-0EDFD5914EA6}|EF_Core_Exam\\EF_Core_Exam.csproj|c:\\users\\shahbnder\\source\\repos\\ef_core_exam\\ef_core_exam\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7A2DAEC-5B3E-4C0B-AC02-0EDFD5914EA6}|EF_Core_Exam\\EF_Core_Exam.csproj|solutionrelative:ef_core_exam\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2DAEC-5B3E-4C0B-AC02-0EDFD5914EA6}|EF_Core_Exam\\EF_Core_Exam.csproj|c:\\users\\shahbnder\\source\\repos\\ef_core_exam\\ef_core_exam\\models\\memberbookloan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7A2DAEC-5B3E-4C0B-AC02-0EDFD5914EA6}|EF_Core_Exam\\EF_Core_Exam.csproj|solutionrelative:ef_core_exam\\models\\memberbookloan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2DAEC-5B3E-4C0B-AC02-0EDFD5914EA6}|EF_Core_Exam\\EF_Core_Exam.csproj|c:\\users\\shahbnder\\source\\repos\\ef_core_exam\\ef_core_exam\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7A2DAEC-5B3E-4C0B-AC02-0EDFD5914EA6}|EF_Core_Exam\\EF_Core_Exam.csproj|solutionrelative:ef_core_exam\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2DAEC-5B3E-4C0B-AC02-0EDFD5914EA6}|EF_Core_Exam\\EF_Core_Exam.csproj|c:\\users\\shahbnder\\source\\repos\\ef_core_exam\\ef_core_exam\\models\\fine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7A2DAEC-5B3E-4C0B-AC02-0EDFD5914EA6}|EF_Core_Exam\\EF_Core_Exam.csproj|solutionrelative:ef_core_exam\\models\\fine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MemberBookLoan.cs",
+              "DocumentMoniker": "C:\\Users\\shahbnder\\source\\repos\\EF_Core_Exam\\EF_Core_Exam\\models\\MemberBookLoan.cs",
+              "RelativeDocumentMoniker": "EF_Core_Exam\\models\\MemberBookLoan.cs",
+              "ToolTip": "C:\\Users\\shahbnder\\source\\repos\\EF_Core_Exam\\EF_Core_Exam\\models\\MemberBookLoan.cs",
+              "RelativeToolTip": "EF_Core_Exam\\models\\MemberBookLoan.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T04:24:44.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Member.cs",
+              "DocumentMoniker": "C:\\Users\\shahbnder\\source\\repos\\EF_Core_Exam\\EF_Core_Exam\\models\\Member.cs",
+              "RelativeDocumentMoniker": "EF_Core_Exam\\models\\Member.cs",
+              "ToolTip": "C:\\Users\\shahbnder\\source\\repos\\EF_Core_Exam\\EF_Core_Exam\\models\\Member.cs",
+              "RelativeToolTip": "EF_Core_Exam\\models\\Member.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T03:44:22.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Fine.cs",
+              "DocumentMoniker": "C:\\Users\\shahbnder\\source\\repos\\EF_Core_Exam\\EF_Core_Exam\\models\\Fine.cs",
+              "RelativeDocumentMoniker": "EF_Core_Exam\\models\\Fine.cs",
+              "ToolTip": "C:\\Users\\shahbnder\\source\\repos\\EF_Core_Exam\\EF_Core_Exam\\models\\Fine.cs",
+              "RelativeToolTip": "EF_Core_Exam\\models\\Fine.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T04:44:20.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\shahbnder\\source\\repos\\EF_Core_Exam\\EF_Core_Exam\\Program.cs",
+              "RelativeDocumentMoniker": "EF_Core_Exam\\Program.cs",
+              "ToolTip": "C:\\Users\\shahbnder\\source\\repos\\EF_Core_Exam\\EF_Core_Exam\\Program.cs",
+              "RelativeToolTip": "EF_Core_Exam\\Program.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAgwFwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T01:13:48.268Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
